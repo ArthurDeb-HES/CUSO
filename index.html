@@ -3,10 +3,92 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#002542">
-  <meta name="description" content="Programme bilingue d’une formation doctorale CUSO sur l’optimisation quantique, à Genève du 1er au 5 février 2027.">
-  <title>Quantum Optimization — CUSO Doctoral Training Programme</title>
+  <meta name="theme-color" content="#e30613">
+  <meta name="description" content="Bilingual HES-SO doctoral workshop on quantum computing at HEPIA Geneva and Fribourg, 2–5 February 2027, with on-site and remote/virtual sessions.">
+  <title>Quantum computing in the numeric era — HES-SO Doctoral Workshop</title>
   <link rel="stylesheet" href="/style.css">
+  <style>
+    :root {
+      --hes-red: #e30613;
+      --hes-dark: #1d1d1b;
+      --hes-grey: #f4f4f4;
+      --hes-border: #d9d9d9;
+    }
+
+    body {
+      color: var(--hes-dark);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .site-header {
+      background: #fff;
+      border-top: 6px solid var(--hes-red);
+      border-bottom: 1px solid var(--hes-border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .brand img {
+      height: 64px;
+      width: auto;
+      display: block;
+    }
+
+    .eyebrow {
+      color: var(--hes-red);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 700;
+    }
+
+    .header-link,
+    .site-footer a,
+    .practical a {
+      color: var(--hes-red);
+      font-weight: 700;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+      color: var(--hes-dark);
+    }
+
+    .day-navigation a {
+      background: var(--hes-red);
+      color: #fff;
+      padding: 0.35rem 0.65rem;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .day-card {
+      border-top: 4px solid var(--hes-red);
+    }
+
+    .day-subtitle {
+      margin: 0.25rem 0 0;
+      color: var(--hes-red);
+      font-weight: 700;
+    }
+
+    .facts dt {
+      color: var(--hes-red);
+      font-weight: 700;
+    }
+
+    .site-footer {
+      border-top: 4px solid var(--hes-red);
+      background: var(--hes-grey);
+      padding: 1rem;
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main-en">Skip to content</a>
@@ -21,81 +103,93 @@
   <div class="content content-en" lang="en">
     <header class="site-header">
       <div class="header-inner">
-        <a class="brand" href="https://www.cuso.ch" target="_blank" rel="noopener noreferrer" aria-label="CUSO official website (opens in a new tab)">
-          <!-- Replace assets/logo-cuso.png with the official colour logo if a higher-quality file is available. -->
-          <img src="/assets/logo-cuso.png" alt="CUSO — Conférence universitaire de Suisse occidentale" width="143" height="69">
+        <a class="brand" href="https://www.hes-so.ch" target="_blank" rel="noopener noreferrer" aria-label="HES-SO official website (opens in a new tab)">
+          <!-- Place official HES-SO colour logo at /assets/logo-hes-so.png -->
+          <img src="/assets/logo-hes-so.png" alt="HES-SO — Haute école spécialisée de Suisse occidentale" width="160" height="48">
         </a>
         <div class="title-block">
-          <p class="eyebrow">CUSO doctoral training programme</p>
-          <h1>Quantum Computing: Foundations and Algorithms</h1>
-          <p class="subtitle">CUSO Doctoral Training – Program and Hands-on Workshops</p>
+          <p class="eyebrow">HES-SO doctoral workshop</p>
+          <h1>Quantum computing in the numeric era</h1>
+          <p class="subtitle">HES-SO – Event programme and hands-on workshops</p>
         </div>
-        <a class="header-link" href="https://www.cuso.ch" target="_blank" rel="noopener noreferrer">cuso.ch<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a class="header-link" href="https://www.hes-so.ch" target="_blank" rel="noopener noreferrer">hes-so.ch<span class="visually-hidden"> (opens in a new tab)</span></a>
       </div>
     </header>
 
     <main id="main-en" class="page-shell">
       <section class="introduction" aria-labelledby="intro-title-en">
-        <h2 id="intro-title-en">About the training</h2>
-        <p>This week-long doctoral training introduces key approaches to quantum optimization, combining conceptual sessions with guided implementation and discussion. The programme moves from quantum algorithms and variational methods to practical exercises and open questions.</p>
+        <h2 id="intro-title-en">About the event</h2>
+        <p>This week-long doctoral workshop introduces key approaches to quantum computing and optimization, combining conceptual sessions with guided implementation and discussion. The event moves from quantum algorithms and variational methods to practical exercises and open questions. It is offered on site at HEPIA Geneva and Fribourg, with remote/virtual sessions available.</p>
         <figure class="quantum-illustration">
-          <img src="/assets/planet-volumes-7dRmpT3vxV8-unsplash.jpg" alt="A researcher working beside quantum-computing equipment in an IBM laboratory" width="2500" height="1667" loading="lazy" decoding="async">
+          <img src="/assets/quantum-computer-ibm.jpg" alt="A researcher working beside quantum-computing equipment in an IBM laboratory" width="2500" height="1667" loading="lazy" decoding="async">
+          <figcaption>Quantum computer in a research laboratory · Photo by <a href="https://newsroom.ibm.com/media-quantum-innovation?keywords=quantum&amp;l=100" target="_blank" rel="noopener noreferrer">Connie Zhou for IBM</a></figcaption>
         </figure>
         <dl class="facts">
-          <div><dt>Audience</dt><dd><strong>Master’s students and doctoral candidates</strong></dd></div>
-          <div><dt>Dates</dt><dd><strong>Monday 1–5 February 2027</strong></dd></div>
-          <div><dt>Venue</dt><dd><strong>HEPIA</strong><br>Geneva, Switzerland</dd></div>
+          <div><dt>Audience</dt><dd><strong>Master’s students, doctoral candidates, academics and professionals</strong></dd></div>
+          <div><dt>Dates</dt><dd><strong>Tuesday 2–Friday 5 February 2027</strong></dd></div>
+          <div>
+            <dt>Venue</dt>
+            <dd>
+              <strong>HEPIA, Geneva and Fribourg</strong><br>
+              <a href="https://www.hesge.ch/hepia/" target="_blank" rel="noopener noreferrer">Rue de la Prairie 4, 1202 Geneva</a><br>
+              <a href="https://www.hes-so.ch/fribourg" target="_blank" rel="noopener noreferrer">Boulevard de Pérolles 80, 1700 Fribourg</a>
+            </dd>
+          </div>
+          <div><dt>Format</dt><dd><strong>On site and remote/virtual sessions</strong></dd></div>
         </dl>
-        <p><a href="https://www.cuso.ch" target="_blank" rel="noopener noreferrer">Learn more about CUSO<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+        <p><a href="https://www.hes-so.ch" target="_blank" rel="noopener noreferrer">Learn more about HES-SO<span class="visually-hidden"> (opens in a new tab)</span></a></p>
       </section>
 
       <section class="programme" aria-labelledby="programme-title-en">
         <div class="section-heading">
-          <div><p class="eyebrow">Monday 1 — Friday 5 February 2027</p><h2 id="programme-title-en">Programme of the week</h2></div>
+          <div><p class="eyebrow">Tuesday 2 — Friday 5 February 2027</p><h2 id="programme-title-en">Event programme</h2></div>
           <p class="table-note">Times are local (CET). Items in square brackets need confirmation.</p>
         </div>
         <p class="carousel-help">Swipe or scroll to move between days. Focus the cards and use the arrow keys to scroll.</p>
-        <nav class="day-navigation" aria-label="Choose a day"><a href="#en-day-1">Monday</a><a href="#en-day-2">Tuesday</a><a href="#en-day-3">Wednesday</a><a href="#en-day-4">Thursday</a><a href="#en-day-5">Friday</a></nav>
+        <nav class="day-navigation" aria-label="Choose a day"><a href="#en-day-1">Tuesday</a><a href="#en-day-2">Wednesday</a><a href="#en-day-3">Thursday</a><a href="#en-day-4">Friday</a></nav>
         <div class="day-carousel" role="region" aria-label="Choose a day" tabindex="0">
             <article class="day-card" id="en-day-1" aria-labelledby="en-day-1-title">
-              <header class="day-card-header"><p class="day-index">Day 01 / 05</p><h3 id="en-day-1-title">Monday <time datetime="2027-02-01">1 February</time></h3></header>
-              <ol class="session-list">
-            <li class="session"><p class="session-meta"><span class="session-time">Time: 09:00–10:30</span><span class="session-speaker"><strong>Speaker(s):</strong> [To be confirmed]</span></p><h4><strong>Lab 1 — Transpilation &amp; compiler internals</strong></h4><p class="session-description">Target-aware circuit synthesis, custom transpilation passes, and routing on heavy-hex topologies.</p></li>
-            <li class="session"><p class="session-meta"><span class="session-time">Time: 11:00–12:30</span><span class="session-speaker"><strong>Speaker(s):</strong> [To be confirmed]</span></p><h4><strong>Lab 2 — Dynamic circuits &amp; quantum error correction</strong></h4><p class="session-description">Mid-circuit measurements, conditional classical feedforward, reset operations, and syndrome-extraction loops.</p></li>
-            <li class="session"><p class="session-meta"><span class="session-time">Time: 14:00–15:30</span><span class="session-speaker"><strong>Speaker(s):</strong> [To be confirmed]</span></p><h4><strong>Lab 3 — Variational algorithms / quantum kernels</strong></h4><p class="session-description">[To be confirmed: possibly variational algorithms, quantum support vector machines, or related methods.]</p></li>
-            <li class="session"><p class="session-meta"><span class="session-time">Time: 16:00–17:30</span><span class="session-speaker"><strong>Speaker(s):</strong> [To be confirmed]</span></p><h4><strong>Lab 4 — Utility-scale transpilation</strong></h4><p class="session-description">[To be confirmed: possibly large-scale transpilation, circuit simulation, or benchmarking.]</p></li>
-            </ol></article>
-            <article class="day-card" id="en-day-2" aria-labelledby="en-day-2-title">
-              <header class="day-card-header"><p class="day-index">Day 02 / 05</p><h3 id="en-day-2-title">Tuesday <time datetime="2027-02-02">2 February</time></h3></header>
+              <header class="day-card-header"><p class="day-index">Day 01 / 04</p><h3 id="en-day-1-title">Tuesday <time datetime="2027-02-02">2 February</time></h3></header>
               <ol class="session-list">
             <li class="session"><p class="session-meta"><span class="session-time">Time: 09:00–10:30</span><span class="session-speaker"><strong>Speaker(s):</strong> [To be confirmed]</span></p><h4><strong>Philosophy of science — Epistemology of quantum theories</strong></h4><p class="session-description">Conceptual framework: realism, instrumentalism, interpretations, and the status of probabilities.</p></li>
             <li class="session"><p class="session-meta"><span class="session-time">Time: 11:00–12:30</span><span class="session-speaker"><strong>Speaker(s):</strong> [To be confirmed]</span></p><h4><strong>Philosophy of science — Methodology and models</strong></h4><p class="session-description">The role of models, analogies, and useful fictions in the construction of physical theories.</p></li>
             <li class="session"><p class="session-meta"><span class="session-time">Time: 14:00–15:30</span><span class="session-speaker"><strong>Speaker(s):</strong> [To be confirmed]</span></p><h4><strong>Discussion workshop</strong></h4><p class="session-description">Connecting philosophical concepts with quantum algorithms.</p></li>
-            <li class="session"><p class="session-meta"><span class="session-time">Time: 16:00–17:30</span><span class="session-speaker"><strong>Speaker(s):</strong> [To be confirmed]</span></p><h4><strong>Guided reading / seminar</strong></h4><p class="session-description">[Text or excerpt to be selected; collective discussion.]</p></li>
+            <li class="session"><p class="session-meta"><span class="session-time">Time: 15:30–17:00</span><span class="session-speaker"><strong>Speaker(s):</strong> [To be confirmed]</span></p><h4><strong>Guided reading / seminar</strong></h4><p class="session-description">[Text or excerpt to be selected; collective discussion.]</p></li>
             </ol></article>
-            <article class="day-card" id="en-day-3" aria-labelledby="en-day-3-title">
-              <header class="day-card-header"><p class="day-index">Day 03 / 05</p><h3 id="en-day-3-title">Wednesday <time datetime="2027-02-03">3 February</time></h3></header>
+
+            <article class="day-card" id="en-day-2" aria-labelledby="en-day-2-title">
+              <header class="day-card-header"><p class="day-index">Day 02 / 04</p><h3 id="en-day-2-title">Wednesday <time datetime="2027-02-03">3 February</time></h3></header>
               <ol class="session-list">
             <li class="session"><p class="session-meta"><span class="session-time">Time: 09:00–10:30</span><span class="session-speaker"><strong>Speaker(s):</strong> [To be confirmed]</span></p><h4><strong>Grover’s algorithm — Foundations</strong></h4><p class="session-description">Amplitude amplification, oracle, iterations, and computational complexity.</p></li>
             <li class="session"><p class="session-meta"><span class="session-time">Time: 11:00–12:30</span><span class="session-speaker"><strong>Speaker(s):</strong> [To be confirmed]</span></p><h4><strong>Grover — Implementation with Qiskit</strong></h4><p class="session-description">Building the oracle and amplification circuit; simulation.</p></li>
             <li class="session"><p class="session-meta"><span class="session-time">Time: 14:00–15:30</span><span class="session-speaker"><strong>Speaker(s):</strong> [To be confirmed]</span></p><h4><strong>Grover — Applications and limitations</strong></h4><p class="session-description">Unstructured search, quadratic speed-up, and practical constraints.</p></li>
-            <li class="session"><p class="session-meta"><span class="session-time">Time: 16:00–17:30</span><span class="session-speaker"><strong>Speaker(s):</strong> [To be confirmed]</span></p><h4><strong>Guided exercises</strong></h4><p class="session-description">Hands-on problem solving.</p></li>
+            <li class="session"><p class="session-meta"><span class="session-time">Time: 15:30–17:00</span><span class="session-speaker"><strong>Speaker(s):</strong> [To be confirmed]</span></p><h4><strong>Guided exercises</strong></h4><p class="session-description">Hands-on problem solving.</p></li>
             </ol></article>
+
+            <article class="day-card" id="en-day-3" aria-labelledby="en-day-3-title">
+              <header class="day-card-header">
+                <p class="day-index">Day 03 / 04</p>
+                <h3 id="en-day-3-title">Thursday <time datetime="2027-02-04">4 February</time></h3>
+                <p class="day-subtitle">Quantum Computing: Foundations and Algorithms</p>
+              </header>
+              <ol class="session-list">
+            <li class="session"><p class="session-meta"><span class="session-time">Time: 09:00–10:30</span><span class="session-speaker"><strong>Speaker(s):</strong> Arthur and Noria</span></p><h4><strong>Optimization and Hamiltonians — Introduction</strong></h4><p class="session-description">Optimization problems, Hamiltonian formulations, and cost encodings.</p></li>
+            <li class="session"><p class="session-meta"><span class="session-time">Time: 11:00–12:30</span><span class="session-speaker"><strong>Speaker(s):</strong> Arthur and Noria</span></p><h4><strong>VQE and variational methods</strong></h4><p class="session-description">Ansatz, energy estimation, and the classical–quantum loop.</p></li>
+            <li class="session"><p class="session-meta"><span class="session-time">Time: 14:00–15:30</span><span class="session-speaker"><strong>Speaker(s):</strong> Arthur and Noria</span></p><h4><strong>Workshop — Building a Hamiltonian</strong></h4><p class="session-description">Practical mapping of an optimization problem to a Hamiltonian.</p></li>
+            <li class="session"><p class="session-meta"><span class="session-time">Time: 15:30–17:00</span><span class="session-speaker"><strong>Speaker(s):</strong> Arthur and Noria</span></p><h4><strong>Simulation and interpreting results</strong></h4><p class="session-description">Reading energy values, convergence, noise, and limitations.</p></li>
+            </ol></article>
+
             <article class="day-card" id="en-day-4" aria-labelledby="en-day-4-title">
-              <header class="day-card-header"><p class="day-index">Day 04 / 05</p><h3 id="en-day-4-title">Thursday <time datetime="2027-02-04">4 February</time></h3></header>
+              <header class="day-card-header">
+                <p class="day-index">Day 04 / 04</p>
+                <h3 id="en-day-4-title">Friday <time datetime="2027-02-05">5 February</time></h3>
+                <p class="day-subtitle">Quantum Computing: Foundations and Algorithms</p>
+              </header>
               <ol class="session-list">
-            <li class="session"><p class="session-meta"><span class="session-time">Time: 09:00–10:30</span><span class="session-speaker"><strong>Speaker(s):</strong> [To be confirmed]</span></p><h4><strong>Optimization and Hamiltonians — Introduction</strong></h4><p class="session-description">Optimization problems, Hamiltonian formulations, and cost encodings.</p></li>
-            <li class="session"><p class="session-meta"><span class="session-time">Time: 11:00–12:30</span><span class="session-speaker"><strong>Speaker(s):</strong> [To be confirmed]</span></p><h4><strong>VQE and variational methods</strong></h4><p class="session-description">Ansatz, energy estimation, and the classical–quantum loop.</p></li>
-            <li class="session"><p class="session-meta"><span class="session-time">Time: 14:00–15:30</span><span class="session-speaker"><strong>Speaker(s):</strong> [To be confirmed]</span></p><h4><strong>Workshop — Building a Hamiltonian</strong></h4><p class="session-description">Practical mapping of an optimization problem to a Hamiltonian.</p></li>
-            <li class="session"><p class="session-meta"><span class="session-time">Time: 16:00–17:30</span><span class="session-speaker"><strong>Speaker(s):</strong> [To be confirmed]</span></p><h4><strong>Simulation and interpreting results</strong></h4><p class="session-description">Reading energy values, convergence, noise, and limitations.</p></li>
-            </ol></article>
-            <article class="day-card" id="en-day-5" aria-labelledby="en-day-5-title">
-              <header class="day-card-header"><p class="day-index">Day 05 / 05</p><h3 id="en-day-5-title">Friday <time datetime="2027-02-05">5 February</time></h3></header>
-              <ol class="session-list">
-            <li class="session"><p class="session-meta"><span class="session-time">Time: 09:00–10:30</span><span class="session-speaker"><strong>Speaker(s):</strong> [To be confirmed]</span></p><h4><strong>QAOA — Principles and construction</strong></h4><p class="session-description">Alternating cost and mixer operators; variational parameters.</p></li>
-            <li class="session"><p class="session-meta"><span class="session-time">Time: 11:00–12:30</span><span class="session-speaker"><strong>Speaker(s):</strong> [To be confirmed]</span></p><h4><strong>QAOA — Implementation and experiments</strong></h4><p class="session-description">Coding a sample problem (Max-Cut or another); simulator run.</p></li>
-            <li class="session"><p class="session-meta"><span class="session-time">Time: 14:00–15:30</span><span class="session-speaker"><strong>Speaker(s):</strong> [To be confirmed]</span></p><h4><strong>QAOA — Analysis and perspectives</strong></h4><p class="session-description">Circuit depth, parameters, performance, and scaling challenges.</p></li>
-            <li class="session"><p class="session-meta"><span class="session-time">Time: 16:00–17:30</span><span class="session-speaker"><strong>Speaker(s):</strong> [To be confirmed]</span></p><h4><strong>Week synthesis and open discussion</strong></h4><p class="session-description">Review, questions, and directions for further work.</p></li>
+            <li class="session"><p class="session-meta"><span class="session-time">Time: 09:00–10:30</span><span class="session-speaker"><strong>Speaker(s):</strong> Arthur and Noria</span></p><h4><strong>QAOA — Principles and construction</strong></h4><p class="session-description">Alternating cost and mixer operators; variational parameters.</p></li>
+            <li class="session"><p class="session-meta"><span class="session-time">Time: 11:00–12:30</span><span class="session-speaker"><strong>Speaker(s):</strong> Arthur and Noria</span></p><h4><strong>QAOA — Implementation and experiments</strong></h4><p class="session-description">Coding a sample problem (Max-Cut or another); simulator run.</p></li>
+            <li class="session"><p class="session-meta"><span class="session-time">Time: 14:00–15:30</span><span class="session-speaker"><strong>Speaker(s):</strong> Arthur and Noria</span></p><h4><strong>QAOA — Analysis and perspectives</strong></h4><p class="session-description">Circuit depth, parameters, performance, and scaling challenges.</p></li>
+            <li class="session"><p class="session-meta"><span class="session-time">Time: 15:30–17:00</span><span class="session-speaker"><strong>Speaker(s):</strong> Arthur and Noria</span></p><h4><strong>Week synthesis and open discussion</strong></h4><p class="session-description">Review, questions, and directions for further work.</p></li>
             </ol></article>
         </div>
       </section>
@@ -103,95 +197,128 @@
       <section class="practical" aria-labelledby="practical-title-en">
         <h2 id="practical-title-en">Practical information</h2>
         <div class="practical-grid">
-          <div><h3>Venue</h3><p>HEPIA, Geneva<br>[Full address to be added]</p></div>
-          <div><h3>Contact &amp; registration</h3><p><a href="mailto:noria.foukia@hesge.ch">Noria Foukia</a><br>Registration: contact Noria.</p></div>
-          <div><h3>Organised within CUSO</h3><p>This training is offered within the framework of CUSO.</p></div>
+          <div>
+            <h3>Venue</h3>
+            <p>
+              HEPIA Geneva and Fribourg<br>
+              <a href="https://www.hesge.ch/hepia/" target="_blank" rel="noopener noreferrer">Rue de la Prairie 4, 1202 Geneva</a><br>
+              <a href="https://www.hes-so.ch/fribourg" target="_blank" rel="noopener noreferrer">Boulevard de Pérolles 80, 1700 Fribourg</a>
+            </p>
+          </div>
+          <div>
+            <h3>Format</h3>
+            <p>On-site sessions at HEPIA Geneva and Fribourg, with remote/virtual sessions available.</p>
+          </div>
+          <div>
+            <h3>Contact &amp; registration</h3>
+            <p><a href="mailto:noria.foukia@hesge.ch">Noria Foukia</a><br>Registration: contact Noria.</p>
+          </div>
+          <div>
+            <h3>Organised within HES-SO</h3>
+            <p>This workshop is offered within the framework of HES-SO.</p>
+          </div>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer"><p><a href="https://www.cuso.ch" target="_blank" rel="noopener noreferrer">Back to the CUSO website<span class="visually-hidden"> (opens in a new tab)</span></a></p><p>This training is offered within the framework of the Conference of University Institutions of Western Switzerland (CUSO).</p></footer>
+    <footer class="site-footer">
+      <p><a href="https://www.hes-so.ch" target="_blank" rel="noopener noreferrer">Back to the HES-SO website<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+      <p>Venue: HEPIA Geneva and Fribourg — Rue de la Prairie 4, 1202 Geneva · Boulevard de Pérolles 80, 1700 Fribourg. Remote/virtual sessions available.</p>
+      <p>This workshop is offered within the framework of the Haute école spécialisée de Suisse occidentale (HES-SO).</p>
+    </footer>
   </div>
 
   <div class="content content-fr" lang="fr">
     <a class="skip-link" href="#main-fr">Aller au contenu</a>
     <header class="site-header">
       <div class="header-inner">
-        <a class="brand" href="https://www.cuso.ch" target="_blank" rel="noopener noreferrer" aria-label="Site officiel de la CUSO (nouvel onglet)">
-          <!-- Remplacer assets/logo-cuso.png par le logo officiel couleur si un fichier de meilleure qualité est disponible. -->
-          <img src="/assets/logo-cuso.png" alt="CUSO — Conférence universitaire de Suisse occidentale" width="143" height="69">
+        <a class="brand" href="https://www.hes-so.ch" target="_blank" rel="noopener noreferrer" aria-label="Site officiel de la HES-SO (nouvel onglet)">
+          <!-- Placer le logo officiel couleur HES-SO dans /assets/logo-hes-so.png -->
+          <img src="/assets/logo-hes-so.png" alt="HES-SO — Haute école spécialisée de Suisse occidentale" width="160" height="48">
         </a>
         <div class="title-block">
-          <p class="eyebrow">Programme doctoral CUSO</p>
-          <h1>Informatique quantique : fondements et algorithmes</h1>
-          <p class="subtitle">Formation doctorale CUSO – Programme et ateliers pratiques</p>
+          <p class="eyebrow">Workshop doctoral HES-SO</p>
+          <h1>Quantum computing in the numeric era</h1>
+          <p class="subtitle">Informatique quantique à l’ère du numérique — HES-SO</p>
         </div>
-        <a class="header-link" href="https://www.cuso.ch" target="_blank" rel="noopener noreferrer">cuso.ch<span class="visually-hidden"> (nouvel onglet)</span></a>
+        <a class="header-link" href="https://www.hes-so.ch" target="_blank" rel="noopener noreferrer">hes-so.ch<span class="visually-hidden"> (nouvel onglet)</span></a>
       </div>
     </header>
 
     <main id="main-fr" class="page-shell">
       <section class="introduction" aria-labelledby="intro-title-fr">
-        <h2 id="intro-title-fr">À propos de la formation</h2>
-        <p>Cette formation doctorale d’une semaine présente les principales approches de l’optimisation quantique, en associant séances conceptuelles, implémentations guidées et discussions. Le programme aborde les algorithmes quantiques et les méthodes variationnelles, puis propose des exercices pratiques et des échanges ouverts.</p>
+        <h2 id="intro-title-fr">À propos de l’événement</h2>
+        <p>Ce workshop doctoral d’une semaine présente les principales approches de l’informatique quantique et de l’optimisation quantique, en associant séances conceptuelles, implémentations guidées et discussions. L’événement aborde les algorithmes quantiques et les méthodes variationnelles, puis propose des exercices pratiques et des échanges ouverts. Il est proposé en présentiel à HEPIA Genève et Fribourg, avec des sessions à distance/virtuelles.</p>
         <figure class="quantum-illustration">
-          <img src="/assets/planet-volumes-7dRmpT3vxV8-unsplash.jpg" alt="Une chercheuse travaille à côté d’équipements de calcul quantique dans un laboratoire IBM" width="2500" height="1667" loading="lazy" decoding="async">
+          <img src="/assets/quantum-computer-ibm.jpg" alt="Une chercheuse travaille à côté d’équipements de calcul quantique dans un laboratoire IBM" width="2500" height="1667" loading="lazy" decoding="async">
+          <figcaption>Ordinateur quantique dans un laboratoire de recherche · Photo de <a href="https://newsroom.ibm.com/media-quantum-innovation?keywords=quantum&amp;l=100" target="_blank" rel="noopener noreferrer">Connie Zhou pour IBM</a></figcaption>
         </figure>
         <dl class="facts">
-          <div><dt>Public visé</dt><dd><strong>Étudiant·e·s de master et doctorant·e·s</strong></dd></div>
-          <div><dt>Dates</dt><dd><strong>Du 1er au 5 février 2027</strong></dd></div>
-          <div><dt>Lieu</dt><dd><strong>HEPIA</strong><br>Genève, Suisse</dd></div>
+          <div><dt>Public visé</dt><dd><strong>Étudiant·e·s de master, doctorant·e·s, académiques et professionnel·le·s</strong></dd></div>
+          <div><dt>Dates</dt><dd><strong>Du mardi 2 au vendredi 5 février 2027</strong></dd></div>
+          <div>
+            <dt>Lieu</dt>
+            <dd>
+              <strong>HEPIA, Genève et Fribourg</strong><br>
+              <a href="https://www.hesge.ch/hepia/" target="_blank" rel="noopener noreferrer">Rue de la Prairie 4, 1202 Genève</a><br>
+              <a href="https://www.hes-so.ch/fribourg" target="_blank" rel="noopener noreferrer">Boulevard de Pérolles 80, 1700 Fribourg</a>
+            </dd>
+          </div>
+          <div><dt>Format</dt><dd><strong>Présentiel et sessions à distance/virtuelles</strong></dd></div>
         </dl>
-        <p><a href="https://www.cuso.ch" target="_blank" rel="noopener noreferrer">En savoir plus sur le CUSO<span class="visually-hidden"> (nouvel onglet)</span></a></p>
+        <p><a href="https://www.hes-so.ch" target="_blank" rel="noopener noreferrer">En savoir plus sur la HES-SO<span class="visually-hidden"> (nouvel onglet)</span></a></p>
       </section>
 
       <section class="programme" aria-labelledby="programme-title-fr">
         <div class="section-heading">
-          <div><p class="eyebrow">Du lundi 1er au vendredi 5 février 2027</p><h2 id="programme-title-fr">Programme de la semaine</h2></div>
+          <div><p class="eyebrow">Du mardi 2 au vendredi 5 février 2027</p><h2 id="programme-title-fr">Programme de l’événement</h2></div>
           <p class="table-note">Horaires locaux (CET). Les éléments entre crochets restent à confirmer.</p>
         </div>
         <p class="carousel-help">Faites glisser ou défiler pour passer d’un jour à l’autre. Le carrousel est aussi défilable au clavier avec les flèches.</p>
-        <nav class="day-navigation" aria-label="Choisir un jour"><a href="#fr-day-1">Lundi</a><a href="#fr-day-2">Mardi</a><a href="#fr-day-3">Mercredi</a><a href="#fr-day-4">Jeudi</a><a href="#fr-day-5">Vendredi</a></nav>
+        <nav class="day-navigation" aria-label="Choisir un jour"><a href="#fr-day-1">Mardi</a><a href="#fr-day-2">Mercredi</a><a href="#fr-day-3">Jeudi</a><a href="#fr-day-4">Vendredi</a></nav>
         <div class="day-carousel" role="region" aria-label="Choisir un jour" tabindex="0">
             <article class="day-card" id="fr-day-1" aria-labelledby="fr-day-1-title">
-              <header class="day-card-header"><p class="day-index">Jour 01 / 05</p><h3 id="fr-day-1-title">Lundi <time datetime="2027-02-01">1er février</time></h3></header>
-              <ol class="session-list">
-            <li class="session"><p class="session-meta"><span class="session-time">Horaire: 09h00–10h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> [À compléter]</span></p><h4><strong>Lab 1 — Transpilation et internes du compilateur</strong></h4><p class="session-description">Synthèse de circuits tenant compte de la cible, passes de transpilation personnalisées et routage sur des topologies <i lang="en">heavy-hex</i>.</p></li>
-            <li class="session"><p class="session-meta"><span class="session-time">Horaire: 11h00–12h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> [À compléter]</span></p><h4><strong>Lab 2 — Circuits dynamiques et correction d’erreurs quantiques</strong></h4><p class="session-description">Mesures en milieu de circuit, <i lang="en">feedforward</i> classique conditionnel, opérations de réinitialisation et boucles d’extraction de syndrome.</p></li>
-            <li class="session"><p class="session-meta"><span class="session-time">Horaire: 14h00–15h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> [À compléter]</span></p><h4><strong>Lab 3 — Algorithmes variationnels / noyaux quantiques</strong></h4><p class="session-description">[À confirmer dans le dépôt : probablement algorithmes variationnels, machines à vecteurs de support quantiques ou méthodes apparentées.]</p></li>
-            <li class="session"><p class="session-meta"><span class="session-time">Horaire: 16h00–17h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> [À compléter]</span></p><h4><strong>Lab 4 — Transpilation à l’échelle utilitaire</strong></h4><p class="session-description">[À confirmer : probablement transpilation à grande échelle, simulation ou évaluation comparative de circuits.]</p></li>
-            </ol></article>
-            <article class="day-card" id="fr-day-2" aria-labelledby="fr-day-2-title">
-              <header class="day-card-header"><p class="day-index">Jour 02 / 05</p><h3 id="fr-day-2-title">Mardi <time datetime="2027-02-02">2 février</time></h3></header>
+              <header class="day-card-header"><p class="day-index">Jour 01 / 04</p><h3 id="fr-day-1-title">Mardi <time datetime="2027-02-02">2 février</time></h3></header>
               <ol class="session-list">
             <li class="session"><p class="session-meta"><span class="session-time">Horaire: 09h00–10h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> [À compléter]</span></p><h4><strong>Philosophie des sciences — Épistémologie des théories quantiques</strong></h4><p class="session-description">Cadre conceptuel : réalisme, instrumentalisme, interprétations et statut des probabilités.</p></li>
             <li class="session"><p class="session-meta"><span class="session-time">Horaire: 11h00–12h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> [À compléter]</span></p><h4><strong>Philosophie des sciences — Méthodologie et modèles</strong></h4><p class="session-description">Rôle des modèles, des analogies et des fictions utiles dans la construction des théories physiques.</p></li>
             <li class="session"><p class="session-meta"><span class="session-time">Horaire: 14h00–15h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> [À compléter]</span></p><h4><strong>Atelier de discussion</strong></h4><p class="session-description">Mise en perspective des concepts philosophiques avec les algorithmes quantiques.</p></li>
-            <li class="session"><p class="session-meta"><span class="session-time">Horaire: 16h00–17h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> [À compléter]</span></p><h4><strong>Lecture guidée / séminaire</strong></h4><p class="session-description">[Texte ou extrait à sélectionner ; discussion collective.]</p></li>
+            <li class="session"><p class="session-meta"><span class="session-time">Horaire: 15h30–17h00</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> [À compléter]</span></p><h4><strong>Lecture guidée / séminaire</strong></h4><p class="session-description">[Texte ou extrait à sélectionner ; discussion collective.]</p></li>
             </ol></article>
-            <article class="day-card" id="fr-day-3" aria-labelledby="fr-day-3-title">
-              <header class="day-card-header"><p class="day-index">Jour 03 / 05</p><h3 id="fr-day-3-title">Mercredi <time datetime="2027-02-03">3 février</time></h3></header>
+
+            <article class="day-card" id="fr-day-2" aria-labelledby="fr-day-2-title">
+              <header class="day-card-header"><p class="day-index">Jour 02 / 04</p><h3 id="fr-day-2-title">Mercredi <time datetime="2027-02-03">3 février</time></h3></header>
               <ol class="session-list">
             <li class="session"><p class="session-meta"><span class="session-time">Horaire: 09h00–10h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> [À compléter]</span></p><h4><strong>Algorithme de Grover — Fondements</strong></h4><p class="session-description">Principe d’amplification d’amplitude, oracle, itérations et complexité.</p></li>
             <li class="session"><p class="session-meta"><span class="session-time">Horaire: 11h00–12h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> [À compléter]</span></p><h4><strong>Grover — Implémentation avec Qiskit</strong></h4><p class="session-description">Construction de l’oracle et du circuit d’amplification ; simulation.</p></li>
             <li class="session"><p class="session-meta"><span class="session-time">Horaire: 14h00–15h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> [À compléter]</span></p><h4><strong>Grover — Applications et limites</strong></h4><p class="session-description">Recherche non structurée, accélération quadratique et contraintes pratiques.</p></li>
-            <li class="session"><p class="session-meta"><span class="session-time">Horaire: 16h00–17h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> [À compléter]</span></p><h4><strong>Exercices dirigés</strong></h4><p class="session-description">Manipulation et résolution de problèmes.</p></li>
+            <li class="session"><p class="session-meta"><span class="session-time">Horaire: 15h30–17h00</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> [À compléter]</span></p><h4><strong>Exercices dirigés</strong></h4><p class="session-description">Manipulation et résolution de problèmes.</p></li>
             </ol></article>
+
+            <article class="day-card" id="fr-day-3" aria-labelledby="fr-day-3-title">
+              <header class="day-card-header">
+                <p class="day-index">Jour 03 / 04</p>
+                <h3 id="fr-day-3-title">Jeudi <time datetime="2027-02-04">4 février</time></h3>
+                <p class="day-subtitle">Quantum Computing: Foundations and Algorithms</p>
+              </header>
+              <ol class="session-list">
+            <li class="session"><p class="session-meta"><span class="session-time">Horaire: 09h00–10h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> Arthur et Noria</span></p><h4><strong>Optimisation et hamiltoniens — Introduction</strong></h4><p class="session-description">Problèmes d’optimisation, formulation en hamiltoniens et encodage des coûts.</p></li>
+            <li class="session"><p class="session-meta"><span class="session-time">Horaire: 11h00–12h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> Arthur et Noria</span></p><h4><strong>VQE et méthodes variationnelles</strong></h4><p class="session-description">Principe de l’<i lang="en">ansatz</i>, estimation d’énergie et boucle classique-quantique.</p></li>
+            <li class="session"><p class="session-meta"><span class="session-time">Horaire: 14h00–15h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> Arthur et Noria</span></p><h4><strong>Atelier — Construction d’un hamiltonien</strong></h4><p class="session-description">Exercice pratique : traduire un problème d’optimisation en hamiltonien.</p></li>
+            <li class="session"><p class="session-meta"><span class="session-time">Horaire: 15h30–17h00</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> Arthur et Noria</span></p><h4><strong>Simulation et interprétation des résultats</strong></h4><p class="session-description">Lecture des énergies, convergence, bruit et limitations.</p></li>
+            </ol></article>
+
             <article class="day-card" id="fr-day-4" aria-labelledby="fr-day-4-title">
-              <header class="day-card-header"><p class="day-index">Jour 04 / 05</p><h3 id="fr-day-4-title">Jeudi <time datetime="2027-02-04">4 février</time></h3></header>
+              <header class="day-card-header">
+                <p class="day-index">Jour 04 / 04</p>
+                <h3 id="fr-day-4-title">Vendredi <time datetime="2027-02-05">5 février</time></h3>
+                <p class="day-subtitle">Quantum Computing: Foundations and Algorithms</p>
+              </header>
               <ol class="session-list">
-            <li class="session"><p class="session-meta"><span class="session-time">Horaire: 09h00–10h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> [À compléter]</span></p><h4><strong>Optimisation et hamiltoniens — Introduction</strong></h4><p class="session-description">Problèmes d’optimisation, formulation en hamiltoniens et encodage des coûts.</p></li>
-            <li class="session"><p class="session-meta"><span class="session-time">Horaire: 11h00–12h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> [À compléter]</span></p><h4><strong>VQE et méthodes variationnelles</strong></h4><p class="session-description">Principe de l’<i lang="en">ansatz</i>, estimation d’énergie et boucle classique-quantique.</p></li>
-            <li class="session"><p class="session-meta"><span class="session-time">Horaire: 14h00–15h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> [À compléter]</span></p><h4><strong>Atelier — Construction d’un hamiltonien</strong></h4><p class="session-description">Exercice pratique : traduire un problème d’optimisation en hamiltonien.</p></li>
-            <li class="session"><p class="session-meta"><span class="session-time">Horaire: 16h00–17h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> [À compléter]</span></p><h4><strong>Simulation et interprétation des résultats</strong></h4><p class="session-description">Lecture des énergies, convergence, bruit et limitations.</p></li>
-            </ol></article>
-            <article class="day-card" id="fr-day-5" aria-labelledby="fr-day-5-title">
-              <header class="day-card-header"><p class="day-index">Jour 05 / 05</p><h3 id="fr-day-5-title">Vendredi <time datetime="2027-02-05">5 février</time></h3></header>
-              <ol class="session-list">
-            <li class="session"><p class="session-meta"><span class="session-time">Horaire: 09h00–10h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> [À compléter]</span></p><h4><strong>QAOA — Principe et construction</strong></h4><p class="session-description">Alternance d’opérateurs de coût et de mélange ; paramètres variationnels.</p></li>
-            <li class="session"><p class="session-meta"><span class="session-time">Horaire: 11h00–12h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> [À compléter]</span></p><h4><strong>QAOA — Implémentation et expériences</strong></h4><p class="session-description">Programmation d’un problème type (Max-Cut ou autre) et exécution sur simulateur.</p></li>
-            <li class="session"><p class="session-meta"><span class="session-time">Horaire: 14h00–15h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> [À compléter]</span></p><h4><strong>QAOA — Analyse et perspectives</strong></h4><p class="session-description">Profondeur du circuit, paramètres, performances et défis du passage à l’échelle.</p></li>
-            <li class="session"><p class="session-meta"><span class="session-time">Horaire: 16h00–17h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> [À compléter]</span></p><h4><strong>Synthèse de la semaine et discussion ouverte</strong></h4><p class="session-description">Bilan, questions et pistes de prolongement.</p></li>
+            <li class="session"><p class="session-meta"><span class="session-time">Horaire: 09h00–10h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> Arthur et Noria</span></p><h4><strong>QAOA — Principe et construction</strong></h4><p class="session-description">Alternance d’opérateurs de coût et de mélange ; paramètres variationnels.</p></li>
+            <li class="session"><p class="session-meta"><span class="session-time">Horaire: 11h00–12h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> Arthur et Noria</span></p><h4><strong>QAOA — Implémentation et expériences</strong></h4><p class="session-description">Programmation d’un problème type (Max-Cut ou autre) et exécution sur simulateur.</p></li>
+            <li class="session"><p class="session-meta"><span class="session-time">Horaire: 14h00–15h30</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> Arthur et Noria</span></p><h4><strong>QAOA — Analyse et perspectives</strong></h4><p class="session-description">Profondeur du circuit, paramètres, performances et défis du passage à l’échelle.</p></li>
+            <li class="session"><p class="session-meta"><span class="session-time">Horaire: 15h30–17h00</span><span class="session-speaker"><strong>Intervenant·e·s:</strong> Arthur et Noria</span></p><h4><strong>Synthèse de la semaine et discussion ouverte</strong></h4><p class="session-description">Bilan, questions et pistes de prolongement.</p></li>
             </ol></article>
         </div>
       </section>
@@ -199,14 +326,35 @@
       <section class="practical" aria-labelledby="practical-title-fr">
         <h2 id="practical-title-fr">Informations pratiques</h2>
         <div class="practical-grid">
-          <div><h3>Lieu</h3><p>HEPIA, Genève<br>[Adresse complète à ajouter]</p></div>
-          <div><h3>Contact et inscription</h3><p><a href="mailto:noria.foukia@hesge.ch">Noria Foukia</a><br>Inscription : contacter Noria.</p></div>
-          <div><h3>Dans le cadre de la CUSO</h3><p>Cette formation est proposée dans le cadre de la CUSO.</p></div>
+          <div>
+            <h3>Lieu</h3>
+            <p>
+              HEPIA Genève et Fribourg<br>
+              <a href="https://www.hesge.ch/hepia/" target="_blank" rel="noopener noreferrer">Rue de la Prairie 4, 1202 Genève</a><br>
+              <a href="https://www.hes-so.ch/fribourg" target="_blank" rel="noopener noreferrer">Boulevard de Pérolles 80, 1700 Fribourg</a>
+            </p>
+          </div>
+          <div>
+            <h3>Format</h3>
+            <p>Sessions en présentiel à HEPIA Genève et Fribourg, avec sessions à distance/virtuelles disponibles.</p>
+          </div>
+          <div>
+            <h3>Contact et inscription</h3>
+            <p><a href="mailto:noria.foukia@hesge.ch">Noria Foukia</a><br>Inscription : contacter Noria.</p>
+          </div>
+          <div>
+            <h3>Dans le cadre de la HES-SO</h3>
+            <p>Ce workshop est proposé dans le cadre de la HES-SO.</p>
+          </div>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer"><p><a href="https://www.cuso.ch" target="_blank" rel="noopener noreferrer">Retour au site du CUSO<span class="visually-hidden"> (nouvel onglet)</span></a></p><p>Cette formation est proposée dans le cadre de la Conférence Universitaire de Suisse Occidentale (CUSO).</p></footer>
+    <footer class="site-footer">
+      <p><a href="https://www.hes-so.ch" target="_blank" rel="noopener noreferrer">Retour au site de la HES-SO<span class="visually-hidden"> (nouvel onglet)</span></a></p>
+      <p>Lieu : HEPIA Genève et Fribourg — Rue de la Prairie 4, 1202 Genève · Boulevard de Pérolles 80, 1700 Fribourg. Sessions à distance/virtuelles disponibles.</p>
+      <p>Ce workshop est proposé dans le cadre de la Haute école spécialisée de Suisse occidentale (HES-SO).</p>
+    </footer>
   </div>
 </body>
 </html>
